@@ -1,0 +1,20 @@
+# Build output
+/NotifyGuard.exe
+/NotifyGuard.pdb
+/dist/
+
+# Runtime data (per-machine, generated next to the exe)
+/NotifyGuard.ini
+/NotifyGuard.log
+/NotifyGuard.log.old
+/NotifyGuard.state
+
+# Local test screenshots / private desktop captures
+/evidence/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+*.user
+.vs/
+.idea/
